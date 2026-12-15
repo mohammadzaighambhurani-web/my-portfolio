@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of Mohammad Zaigham Bhurani — Future Innovator, Creative Mind and Tech Explorer." />
+    <title>Mohammad Zaigham Bhurani — Future Innovator</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='32,4 58,20 58,44 32,60 6,44 6,20' fill='none' stroke='%2338bdf8' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23a855f7'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body>
+
+    <!-- ============ LOADING SCREEN ============ -->
+    <div id="loader" aria-hidden="true">
+      <div class="loader-inner">
+        <svg class="loader-logo" viewBox="0 0 120 120" width="110" height="110" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#38bdf8" />
+              <stop offset="1" stop-color="#a855f7" />
+            </linearGradient>
+          </defs>
+          <polygon class="logo-hex" points="60,8 106,34 106,86 60,112 14,86 14,34" fill="none" stroke="url(#lg1)" stroke-width="3" />
+          <polygon class="logo-hex-inner" points="60,28 90,45 90,75 60,92 30,75 30,45" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.5" />
+          <circle class="logo-core" cx="60" cy="60" r="10" fill="url(#lg1)" />
+          <path class="logo-orbit" d="M 60 8 A 52 52 0 0 1 106 34" fill="none" stroke="#a855f7" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <p class="loader-text">Initializing Experience<span class="dots"></span></p>
+        <div class="loader-bar"><span id="loaderFill"></span></div>
+        <p class="loader-pct" id="loaderPct">0%</p>
+      </div>
+    </div>
+
+    <!-- ============ NAVIGATION ============ -->
+    <header id="navbar">
+      <nav class="nav-inner">
+        <a href="#home" class="nav-logo" aria-label="Home">
+          <svg viewBox="0 0 64 64" width="34" height="34" aria-hidden="true">
+            <defs>
+              <linearGradient id="nlg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#38bdf8" />
+                <stop offset="1" stop-color="#a855f7" />
+              </linearGradient>
+            </defs>
+            <polygon points="32,4 58,20 58,44 32,60 6,44 6,20" fill="none" stroke="url(#nlg)" stroke-width="4" />
+            <circle cx="32" cy="32" r="7" fill="url(#nlg)" />
+          </svg>
+          <span>Zaigham<span class="text-accent">.dev</span></span>
+        </a>
+        <button id="navToggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul id="navMenu" class="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#interests">Interests</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#vision">Future Vision</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-progress" id="navProgress"></div>
+    </header>
+
+    <main>
+
+      <!-- ============ HERO / HOME ============ -->
+      <section id="home" class="hero">
+        <div class="bg-fx" aria-hidden="true">
+          <div class="grid-overlay"></div>
+          <div class="orb orb-1"></div>
+          <div class="orb orb-2"></div>
+          <div class="orb orb-3"></div>
+          <canvas id="particles"></canvas>
+        </div>
+        <div class="hero-inner">
+          <div class="hero-text reveal">
+            <p class="hero-eyebrow"><span class="pulse-dot"></span> Welcome to my universe</p>
+            <h1 class="hero-name">Mohammad Zaigham <span class="gradient-text">Bhurani</span></h1>
+            <p class="hero-roles">
+              <span>Future Innovator</span><i></i><span>Creative Mind</span><i></i><span>Tech Explorer</span>
+            </p>
+            <p class="hero-intro">
+              A curious student exploring coding, gaming, artificial intelligence and football —
+              turning ideas into reality, one experiment at a time.
+            </p>
+            <div class="hero-actions">
+              <a href="#about" class="btn btn-primary">Explore My World</a>
+              <a href="#projects" class="btn btn-ghost">Discover More</a>
+            </div>
+          </div>
+          <div class="hero-visual reveal">
+            <div class="avatar-ring" aria-hidden="true"><span></span></div>
+            <div class="avatar-frame">
+              <img
+                src="https://images.pexels.com/photos/37911407/pexels-photo-37911407.jpeg?auto=compress&cs=tinysrgb&w=700&h=900&fit=crop"
+                alt="Futuristic AI avatar of Mohammad Zaigham Bhurani"
+                loading="eager" />
+              <div class="avatar-scan" aria-hidden="true"></div>
+            </div>
+            <div class="hud hud-1 glass"><b>AI</b> Ready</div>
+            <div class="hud hud-2 glass"><b>XP</b> Leveling Up</div>
+            <div class="hud hud-3 glass"><b>Mode</b> Creative</div>
+          </div>
+        </div>
+        <a href="#about" class="scroll-hint" aria-label="Scroll down">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </a>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section id="about" class="section">
+        <div class="section-head reveal">
+          <p class="section-tag">// 01 — About Me</p>
+          <h2>The Story So Far</h2>
+          <p class="section-sub">A quick look at who I am and what drives me.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy glass reveal">
+            <p>
+              I'm a curious and ambitious student interested in technology, creativity and innovation.
+              I enjoy exploring new ideas, learning new skills and discovering how technology can shape
+              the future. I believe in continuously improving myself and turning creative ideas into reality.
+            </p>
+            <p class="about-note">Every project starts with curiosity — and the courage to try.</p>
+          </div>
+          <ul class="traits">
+            <li class="glass reveal"><span class="trait-icon" style="--h:190"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></svg></span>Creative</li>
+            <li class="glass reveal"><span class="trait-icon" style="--h:262"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg></span>Curious</li>
+            <li class="glass reveal"><span class="trait-icon" style="--h:330"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></span>Ambitious</li>
+            <li class="glass reveal"><span class="trait-icon" style="--h:190"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12M6 8h12M4 13h16l-2 8H6z"/></svg></span>Competitive</li>
+            <li class="glass reveal"><span class="trait-icon" style="--h:262"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>Hardworking</li>
+            <li class="glass reveal"><span class="trait-icon" style="--h:330"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7z"/></svg></span>Innovative</li>
+            <li class="glass reveal"><span class="trait-icon" style="--h:190"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="7" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span>Independent</li>
+            <li class="glass reveal"><span class="trait-icon" style="--h:330"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l9-8 9 8M5 10v10h14V10"/></svg></span>Adventurous</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ INTERESTS ============ -->
+      <section id="interests" class="section">
+        <div class="section-head reveal">
+          <p class="section-tag">// 02 — Interests</p>
+          <h2>What Fuels My Curiosity</h2>
+          <p class="section-sub">The worlds I love exploring — from code to the football pitch.</p>
+        </div>
+        <div class="cards-3">
+          <article class="interest-card glass reveal">
+            <div class="card-glow" style="--h:190"></div>
+            <img class="card-img" src="https://images.pexels.com/photos/41691693/pexels-photo-41691693.jpeg?auto=compress&cs=tinysrgb&w=800&h=460&fit=crop" alt="Programming code on a screen" loading="lazy" />
+            <div class="card-body">
+              <span class="card-icon" style="--h:190"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 5l-2 14"/></svg></span>
+              <h3>Coding &amp; Programming</h3>
+              <ul>
+                <li>Learning to code</li>
+                <li>Building websites</li>
+                <li>Exploring programming</li>
+              </ul>
+            </div>
+          </article>
+          <article class="interest-card glass reveal">
+            <div class="card-glow" style="--h:262"></div>
+            <img class="card-img" src="https://images.pexels.com/photos/14314636/pexels-photo-14314636.jpeg?auto=compress&cs=tinysrgb&w=800&h=460&fit=crop" alt="Futuristic digital eye with network patterns" loading="lazy" />
+            <div class="card-body">
+              <span class="card-icon" style="--h:262"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg></span>
+              <h3>Artificial Intelligence</h3>
+              <ul>
+                <li>Exploring AI tools</li>
+                <li>Discovering future AI technology</li>
+                <li>Learning how AI works</li>
+              </ul>
+            </div>
+          </article>
+          <article class="interest-card glass reveal">
+            <div class="card-glow" style="--h:330"></div>
+            <img class="card-img" src="https://images.pexels.com/photos/40270780/pexels-photo-40270780.jpeg?auto=compress&cs=tinysrgb&w=800&h=460&fit=crop" alt="Blue electronic circuit board" loading="lazy" />
+            <div class="card-body">
+              <span class="card-icon" style="--h:330"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg></span>
+              <h3>Technology</h3>
+              <ul>
+                <li>Computers &amp; robotics</li>
+                <li>Cybersecurity</li>
+                <li>Future innovations</li>
+              </ul>
+            </div>
+          </article>
+          <article class="interest-card glass reveal">
+            <div class="card-glow" style="--h:262"></div>
+            <img class="card-img" src="https://images.pexels.com/photos/9794458/pexels-photo-9794458.jpeg?auto=compress&cs=tinysrgb&w=800&h=460&fit=crop" alt="Gaming setup with neon lights" loading="lazy" />
+            <div class="card-body">
+              <span class="card-icon" style="--h:262"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01M17.3 5H6.7a5 5 0 00-4.9 6l1.4 7a2 2 0 003.3 1l1.8-2h6.6l1.8 2a2 2 0 003.3-1l1.4-7a5 5 0 00-4.9-6z"/></svg></span>
+              <h3>Gaming</h3>
+              <ul>
+                <li>EA SPORTS FC Mobile</li>
+                <li>Gaming technology</li>
+                <li>Football games</li>
+              </ul>
+            </div>
+          </article>
+          <article class="interest-card interest-wide glass reveal">
+            <div class="card-glow" style="--h:190"></div>
+            <img class="card-img" src="https://images.pexels.com/photos/30651230/pexels-photo-30651230.jpeg?auto=compress&cs=tinysrgb&w=1200&h=460&fit=crop" alt="Football stadium at night" loading="lazy" />
+            <div class="card-body">
+              <span class="card-icon" style="--h:190"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7l4.5 3.2-1.7 5.3h-5.6L7.5 10.2z"/></svg></span>
+              <h3>Football</h3>
+              <div class="football-cols">
+                <div>
+                  <p class="mini-label">Favourite Clubs</p>
+                  <span class="chip">Real Madrid</span>
+                  <span class="chip">Bayern Munich</span>
+                  <span class="chip">Paris Saint-Germain</span>
+                </div>
+                <div>
+                  <p class="mini-label">Favourite Players</p>
+                  <span class="chip">Cristiano Ronaldo</span>
+                  <span class="chip">Kylian Mbappé</span>
+                  <span class="chip">Neymar Jr.</span>
+                  <span class="chip">Ronaldo Nazário (R9)</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ SKILLS ============ -->
+      <section id="skills" class="section">
+        <div class="section-head reveal">
+          <p class="section-tag">// 03 — Skills</p>
+          <h2>Abilities I'm Building</h2>
+          <p class="section-sub">Strengths I practice every day — always improving, never finished.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill glass reveal"><span class="card-icon" style="--h:190"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 017 7c0 2.5-1.2 4-2.5 5.5-.8 1-1.5 2-1.5 3.5h-6c0-1.5-.7-2.5-1.5-3.5C6.2 13 5 11.5 5 9a7 7 0 017-7z"/><path d="M9 21h6"/></svg></span><h3>Creative Thinking</h3><p>Finding fresh angles and new ideas in everything I do.</p></div>
+          <div class="skill glass reveal"><span class="card-icon" style="--h:262"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 12l9-5M12 12v10M12 12L3 7"/></svg></span><h3>Problem-Solving</h3><p>Breaking big challenges into small, solvable steps.</p></div>
+          <div class="skill glass reveal"><span class="card-icon" style="--h:330"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg></span><h3>Technology Exploration</h3><p>Testing new tools, apps and gadgets to see how they tick.</p></div>
+          <div class="skill glass reveal"><span class="card-icon" style="--h:190"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 5l-2 14"/></svg></span><h3>Coding</h3><p>Learning to program and building small web experiences.</p></div>
+          <div class="skill glass reveal"><span class="card-icon" style="--h:262"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7z"/></svg></span><h3>Innovation</h3><p>Turning "what if?" into real things I can show and share.</p></div>
+          <div class="skill glass reveal"><span class="card-icon" style="--h:330"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V2H6.5A2.5 2.5 0 004 4.5v15z"/><path d="M4 19.5A2.5 2.5 0 006.5 22H20v-5"/></svg></span><h3>Learning New Things</h3><p>Constantly picking up new skills and ideas on my own.</p></div>
+        </div>
+      </section>
+
+      <!-- ============ PROJECTS ============ -->
+      <section id="projects" class="section">
+        <div class="section-head reveal">
+          <p class="section-tag">// 04 — Projects</p>
+          <h2>Things I'm Building</h2>
+          <p class="section-sub">A showcase of my work — new projects landing here soon.</p>
+        </div>
+        <div class="cards-3" id="projectGrid">
+          <article class="interest-card glass reveal">
+            <div class="card-glow" style="--h:190"></div>
+            <img class="card-img" src="https://images.pexels.com/photos/2047905/pexels-photo-2047905.jpeg?auto=compress&cs=tinysrgb&w=800&h=460&fit=crop" alt="Laptop glowing in the dark" loading="lazy" />
+            <div class="card-body">
+              <h3>Project One — Coming Soon</h3>
+              <p>A placeholder for my first big build. Description coming soon.</p>
+              <a href="#contact" class="btn btn-small btn-outline">View Project</a>
+            </div>
+          </article>
+          <article class="interest-card glass reveal">
+            <div class="card-glow" style="--h:262"></div>
+            <img class="card-img" src="https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800&h=460&fit=crop" alt="Robotic hand reaching into a digital network" loading="lazy" />
+            <div class="card-body">
+              <h3>Project Two — Coming Soon</h3>
+              <p>A placeholder for an AI-flavoured experiment. Description coming soon.</p>
+              <a href="#contact" class="btn btn-small btn-outline">View Project</a>
+            </div>
+          </article>
+          <article class="interest-card glass reveal">
+            <div class="card-glow" style="--h:330"></div>
+            <img class="card-img" src="https://images.pexels.com/photos/40342986/pexels-photo-40342986.jpeg?auto=compress&cs=tinysrgb&w=800&h=460&fit=crop" alt="Close-up of a circuit board" loading="lazy" />
+            <div class="card-body">
+              <h3>Project Three — Coming Soon</h3>
+              <p>A placeholder for a hardware or gaming idea. Description coming soon.</p>
+              <a href="#contact" class="btn btn-small btn-outline">View Project</a>
+            </div>
+          </article>
+        </div>
+        <p class="projects-hint reveal">These are starter cards — replace the titles, text and images whenever you like.</p>
+      </section>
+
+      <!-- ============ GALLERY ============ -->
+      <section id="gallery" class="section">
+        <div class="section-head reveal">
+          <p class="section-tag">// 05 — Gallery</p>
+          <h2>Creative Gallery</h2>
+          <p class="section-sub">Designs, experiments and creations from my journey.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="g-item reveal"><img src="https://images.pexels.com/photos/17486100/pexels-photo-17486100.png?auto=compress&cs=tinysrgb&w=800&h=800&fit=crop" alt="Abstract neural network render" loading="lazy" /><figcaption>Neural Dreams</figcaption></figure>
+          <figure class="g-item reveal"><img src="https://images.pexels.com/photos/8108685/pexels-photo-8108685.jpeg?auto=compress&cs=tinysrgb&w=800&h=800&fit=crop" alt="Neon geometric light shapes" loading="lazy" /><figcaption>Neon Geometry</figcaption></figure>
+          <figure class="g-item reveal"><img src="https://images.pexels.com/photos/3520692/pexels-photo-3520692.jpeg?auto=compress&cs=tinysrgb&w=800&h=800&fit=crop" alt="Black and white circuit board" loading="lazy" /><figcaption>Circuit Study</figcaption></figure>
+          <figure class="g-item reveal"><img src="https://images.pexels.com/photos/15395610/pexels-photo-15395610.jpeg?auto=compress&cs=tinysrgb&w=800&h=800&fit=crop" alt="Colorful abstract light streaks" loading="lazy" /><figcaption>Light Trails</figcaption></figure>
+          <figure class="g-item reveal"><img src="https://images.pexels.com/photos/11636368/pexels-photo-11636368.png?auto=compress&cs=tinysrgb&w=800&h=800&fit=crop" alt="Futuristic metallic sphere with light patterns" loading="lazy" /><figcaption>Chrome Orb</figcaption></figure>
+          <figure class="g-item reveal"><img src="https://images.pexels.com/photos/36581425/pexels-photo-36581425.jpeg?auto=compress&cs=tinysrgb&w=800&h=800&fit=crop" alt="Glowing blue neon light" loading="lazy" /><figcaption>Blue Signal</figcaption></figure>
+        </div>
+      </section>
+
+      <!-- ============ FUTURE VISION ============ -->
+      <section id="vision" class="section vision">
+        <div class="bg-fx" aria-hidden="true">
+          <div class="orb orb-1"></div>
+          <div class="orb orb-3"></div>
+        </div>
+        <div class="section-head reveal">
+          <p class="section-tag">// 06 — Future Vision</p>
+          <h2 class="vision-title">"The Future Is Something<br />I Want to <span class="gradient-text">Create.</span>"</h2>
+        </div>
+        <div class="vision-grid">
+          <div class="vision-item glass reveal"><b>01</b><h3>Explore Future Tech</h3><p>Dive deep into emerging technologies before they go mainstream.</p></div>
+          <div class="vision-item glass reveal"><b>02</b><h3>Build Innovative Projects</h3><p>Create tools, sites and experiments that solve real problems.</p></div>
+          <div class="vision-item glass reveal"><b>03</b><h3>Master AI &amp; Coding</h3><p>Learn advanced AI and programming, one challenge at a time.</p></div>
+          <div class="vision-item glass reveal"><b>04</b><h3>Succeed in Multiple Fields</h3><p>Grow across technology, business and creative work.</p></div>
+          <div class="vision-item glass reveal"><b>05</b><h3>Ideas Into Reality</h3><p>Turn every creative spark into something people can use.</p></div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT / FOOTER CTA ============ -->
+      <section id="contact" class="section contact">
+        <div class="contact-box glass reveal">
+          <h2>Let's Build the Future Together</h2>
+          <p>Enjoying what you see? The best is yet to come — check back as the journey unfolds.</p>
+          <a href="#home" class="btn btn-primary">Back to the Start</a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+      <div class="footer-inner">
+        <p class="footer-name">Mohammad Zaigham Bhurani</p>
+        <p class="footer-tag">"Dream it. Build it. Live the future."</p>
+        <ul class="footer-nav">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#interests">Interests</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#vision">Future Vision</a></li>
+        </ul>
+        <p class="footer-copy">&copy; <span id="year"></span> Mohammad Zaigham Bhurani. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- ============ CHATBOT ============ -->
+    <button id="chatFab" class="chat-fab" aria-label="Open Ask About Me chat" aria-expanded="false">
+      <svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M21 11.5a8.38 8.38 0 01-8.5 8.5 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 018.5-8.5 8.38 8.38 0 018.5 8.5z"/></svg>
+      <svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+
+    <div id="chatWindow" class="chat-window glass" role="dialog" aria-label="Ask About Me chatbot" aria-hidden="true">
+      <div class="chat-head">
+        <div class="chat-head-id">
+          <span class="bot-avatar">
+            <svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true">
+              <polygon points="32,6 54,19 54,45 32,58 10,45 10,19" fill="none" stroke="#38bdf8" stroke-width="3" />
+              <circle cx="32" cy="32" r="6" fill="#a855f7" />
+            </svg>
+          </span>
+          <div><b>Ask About Me</b><small><span class="online-dot"></span> Online — answers from my site</small></div>
+        </div>
+        <button id="chatClose" class="chat-x" aria-label="Close chat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="chatBody" class="chat-body" aria-live="polite"></div>
+      <div id="chatChips" class="chat-chips"></div>
+      <form id="chatForm" class="chat-form" autocomplete="off">
+        <input id="chatInput" type="text" placeholder="Ask me anything..." aria-label="Your question" maxlength="200" />
+        <button type="submit" aria-label="Send message">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
+        </button>
+      </form>
+    </div>
+
+    <!-- ============ SOUND TOGGLE ============ -->
+    <button id="soundToggle" class="sound-toggle" aria-pressed="false" aria-label="Enable sound effects" title="Sound effects (off by default)">
+      <svg class="ic-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M23 9l-6 6M17 9l6 6"/></svg>
+      <svg class="ic-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 010 7M19 5a9 9 0 010 14"/></svg>
+    </button>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
